@@ -164,3 +164,5 @@ Et si ça te rend service, un café fait toujours plaisir : [ko-fi.com/tchangyst
 ## Licence
 
 [MIT](LICENSE) : tu peux réutiliser, modifier et partager ce code, en gardant la mention de Tchangy Studio.
+
+⭐ **Cette intégration vous est utile ?** Une étoile sur GitHub aide d'autres familles à la trouver.
